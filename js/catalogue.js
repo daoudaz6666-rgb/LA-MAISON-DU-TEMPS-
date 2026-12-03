@@ -3,7 +3,7 @@
 window.CATALOGUE_ADMIN = {
  "modifs": {
   "1": {
-   "prix": 10000,
+   "prix": 15000,
    "image": "images/produits/casio-mwyj5wm70.jpg",
    "illustration": false,
    "nom": "CASIO",
