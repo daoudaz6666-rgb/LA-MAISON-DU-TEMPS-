@@ -32,7 +32,7 @@ window.CATALOGUE_ADMIN = {
    ]
   },
   "2": {
-   "prix": 85000,
+   "prix": 80000,
    "nom": "Patek Philippe Nautilus",
    "marque": "Patek Philippe",
    "type": "montre",
